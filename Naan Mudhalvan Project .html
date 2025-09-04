@@ -1,0 +1,121 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sai Akash Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Hello, I'm <span>Sai Akash</span></h1>
+      <p>Welcome To My Profile 🚀</p>
+      <button id="viewMoreBtn">View More About Me</button>
+    </div>
+  </div>
+
+  <div id="aboutSection" class="hidden">
+    <h2>My Skills & Interests</h2>
+    <ul>
+      <li>💻 Web Development</li>
+      <li>🎨 Creative Designing</li>
+      <li>🚀 Exploring New Things</li>
+      <li>📚 Learning Something Daily</li>
+    </ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html><style>body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #ff0000, #0000ff); /* Red merged with Blue */
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+/* 🔹 Hero Section */
+.hero-text h1 {
+  font-size: 2.8em;
+  margin: 0;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #ffe600; /* Yellow border under heading */
+  display: inline-block;
+}
+
+.hero-text h1 span {
+  color: #ffe600;
+}
+
+.hero-text p {
+  font-size: 1.3em;
+  margin: 20px 0;
+  padding-bottom: 8px;
+  border-bottom: 2px dashed #ffe600; /* Border under subtitle */
+  display: inline-block;
+}
+
+button {
+  margin-top: 20px;
+  background: #ffe600;
+  color: black;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.1em;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ffcc00;
+  transform: scale(1.05);
+}
+
+/* 🔹 About Section */
+#aboutSection {
+  margin-top: 40px;
+  padding: 20px;
+  width: 80%;
+  max-width: 600px;
+  text-align: left;
+  display: none;
+}
+
+#aboutSection h2 {
+  color: #ffe600;
+  text-align: center;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #ffe600; /* Border under heading */
+  display: inline-block;
+}
+
+#aboutSection ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  border-top: 2px solid rgba(255, 255, 255, 0.4); /* Line above skills list */
+  padding-top: 15px;
+}
+
+#aboutSection ul li {
+  font-size: 1.1em;
+  margin: 10px 0;
+}</style><script>document.getElementById("viewMoreBtn").addEventListener("click", function() {
+  const aboutSection = document.getElementById("aboutSection");
+
+  if (aboutSection.style.display === "none" || aboutSection.style.display === "") {
+    aboutSection.style.display = "block"; 
+    this.textContent = "Hide About Me";   
+  } else {
+    aboutSection.style.display = "none";  
+    this.textContent = "View More About Me"; 
+  }
+});</script>
